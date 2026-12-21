@@ -1,0 +1,16 @@
+# Readable sources of password-protected pages: never commit these (see HANDOVER.md, section 9)
+_private/
+
+# Working notes, archives and tools: they stay on Jorien's laptop, not in the public repo.
+# HANDOVER.md mentions her work account and internal paths.
+HANDOVER.md
+SCREENSHOTS.md
+CLAUDE.md
+concepts/
+content/
+tools/
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
